@@ -3,6 +3,20 @@
 Peta perjalanan dari ide mentah menjadi naskah final. Setiap tahap punya
 **input**, **output**, dan **syarat lanjut**. Jangan lompat tahap.
 
+## NCF berjalan adaptif
+
+Tahap **tidak** ditentukan oleh urutan waktu atau centangan manual —
+tahap ditentukan oleh **kondisi nyata folder**. AI (atau penulis) membaca
+apa yang ada, lalu:
+
+- kalau sebuah tahap sudah lengkap → lanjut ke tahap berikutnya
+- kalau ditemukan kekurangan di tahap sebelumnya → kembali perbaiki di
+  sana, jangan paksa maju
+
+Aturan deteksi lengkap ada di `00_SYSTEM/STATE_DETECTOR.md`. Diagram di
+bawah tetap urutan yang benar — deteksi otomatis hanya mengetahui **di
+titik mana proses sekarang berada**.
+
 ```
 IDE
  ↓

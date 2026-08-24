@@ -146,7 +146,24 @@ Framework ini memilih **lambat dan sadar** daripada **cepat dan lupa**.
 
 ---
 
-## 6. Prinsip Utama NCF
+## 6. Sistem Navigasi, Bukan Administrasi
+
+NCF tidak meminta penulis mengisi status manual, memperbarui progres, atau
+mencentang checklist administratif. Semua itu adalah pekerjaan mesin.
+
+> **NCF bukan sistem administrasi. NCF adalah sistem navigasi kreatif.**
+>
+> Penulis fokus membuat keputusan kreatif.
+> Framework menjaga arah dan konsistensi.
+> AI membantu membaca keadaan proyek.
+
+Kalau kamu mendapati diri sedang mengurus formulir alih-alih menulis —
+sesuatu di alur ini bocor. Kembali ke `00_SYSTEM/START.md` dan biarkan
+mesin mengurus posisi.
+
+---
+
+## 7. Prinsip Utama NCF
 
 Kalau semua isi framework ini hilang dan hanya satu kalimat yang tersisa,
 biarlah kalimat ini:
